@@ -1,0 +1,381 @@
+{
+  "site": {
+    "brand": "Go Galapagos",
+    "brandUrl": "https://gogalapagos.com/",
+    "ship": "M/V Galapagos George",
+    "defaultUrl": "https://gogalapagos-george.vercel.app",
+    "lastUpdated": "2026-12-03"
+  },
+  "page": {
+    "path": "/itineraries/8-day-galapagos-cruise-western-islands/",
+    "title": "8 Day Galapagos Cruise: Western Islands | M/V George",
+    "description": "Sail an 8 day Galapagos cruise to Isabela and Fernandina aboard the M/V Galapagos George. Day-by-day route, activity levels and rates. Request a quote.",
+    "h1": "8 Day Galapagos Cruise: Western Islands Expedition",
+    "lead": "Seven nights aboard the M/V Galapagos George, a 100-guest expedition ship, following the young volcanic west: Santiago, Fernandina, Isabela and Santa Cruz.",
+    "heroAlt": "View from Bartolome Island over Pinnacle Rock, a turquoise bay and the volcanic hills of Galapagos"
+  },
+  "trip": {
+    "name": "8-Day Western Islands Galapagos Cruise",
+    "duration": "8 days / 7 nights",
+    "departs": "Sundays, from Baltra Airport (GPS)",
+    "guests": "100 guests maximum, landing in small naturalist-led groups",
+    "activityLevel": "Easy to moderate, with one challenging optional hike",
+    "priceFrom": 6890,
+    "currency": "USD",
+    "priceNote": "per person, double occupancy, in a Junior Suite",
+    "priceValidUntil": "2027-12-31"
+  },
+  "highlights": [
+    "Marine iguanas, flightless cormorants and Galapagos penguins on Fernandina and western Isabela",
+    "Giant tortoises in the wild in the Santa Cruz highlands",
+    "Snorkeling with sea turtles in the cool, nutrient-rich Bolivar Channel",
+    "Two guided excursions a day with a choice of activity levels"
+  ],
+  "days": [
+    {
+      "title": "Arrive at Baltra and visit the Santa Cruz highlands",
+      "weekday": "Sunday",
+      "region": "Santa Cruz",
+      "level": "Easy",
+      "sites": [
+        "Baltra Airport",
+        "Santa Cruz Highlands"
+      ],
+      "morning": "Fly from Quito or Guayaquil to Baltra, where your naturalist guides meet you and escort you to the ship.",
+      "afternoon": "Walk among wild giant tortoises in the misty highlands of Santa Cruz, then explore a collapsed lava tunnel.",
+      "activities": [
+        "Nature walk",
+        "Lava tunnel"
+      ],
+      "wildlife": [
+        "Giant tortoises",
+        "Darwin's finches",
+        "Vermilion flycatchers"
+      ]
+    },
+    {
+      "title": "Santiago Island: Puerto Egas and Buccaneer Cove",
+      "weekday": "Monday",
+      "region": "Santiago",
+      "level": "Moderate",
+      "sites": [
+        "Puerto Egas",
+        "Buccaneer Cove"
+      ],
+      "morning": "A wet landing on black sand leads to tidal pools and grottos where fur seals rest in the shade. Snorkel from the beach afterwards.",
+      "afternoon": "Cruise by panga (zodiac) beneath the painted cliffs of Buccaneer Cove, or paddle them by kayak.",
+      "activities": [
+        "Hike (about 1.5 hours)",
+        "Snorkeling",
+        "Panga ride",
+        "Kayaking"
+      ],
+      "wildlife": [
+        "Galapagos fur seals",
+        "Sea lions",
+        "Marine iguanas"
+      ]
+    },
+    {
+      "title": "Fernandina and Punta Vicente Roca",
+      "weekday": "Tuesday",
+      "region": "Fernandina",
+      "level": "Moderate",
+      "sites": [
+        "Punta Espinoza",
+        "Punta Vicente Roca"
+      ],
+      "morning": "Step ashore at Punta Espinoza, on one of the most pristine islands in the archipelago, among large colonies of marine iguanas.",
+      "afternoon": "Snorkel below the volcanic walls of Punta Vicente Roca, where cold upwellings attract turtles, penguins and rare fish.",
+      "activities": [
+        "Lava walk",
+        "Deep-water snorkeling",
+        "Panga ride"
+      ],
+      "wildlife": [
+        "Marine iguanas",
+        "Flightless cormorants",
+        "Galapagos penguins",
+        "Green sea turtles"
+      ]
+    },
+    {
+      "title": "Isabela: Urbina Bay and Tagus Cove",
+      "weekday": "Wednesday",
+      "region": "Isabela",
+      "level": "Moderate",
+      "sites": [
+        "Urbina Bay",
+        "Tagus Cove"
+      ],
+      "morning": "Cross a shoreline lifted out of the sea in 1954, looking for land iguanas and, in season, giant tortoises.",
+      "afternoon": "Climb the trail above Tagus Cove to see Darwin Lake and the volcanoes of northern Isabela, then snorkel along the wall.",
+      "activities": [
+        "Uphill hike with stairs",
+        "Snorkeling",
+        "Kayaking or glass-bottom boat"
+      ],
+      "wildlife": [
+        "Land iguanas",
+        "Giant tortoises (seasonal)",
+        "Penguins",
+        "Sea turtles"
+      ]
+    },
+    {
+      "title": "Isabela: Punta Moreno and Elizabeth Bay",
+      "weekday": "Thursday",
+      "region": "Isabela",
+      "level": "Moderate",
+      "sites": [
+        "Punta Moreno",
+        "Elizabeth Bay"
+      ],
+      "morning": "Walk over rope-like pahoehoe lava dotted with brackish pools that draw flamingos and herons.",
+      "afternoon": "A quiet panga ride through the red mangroves of Elizabeth Bay, with no landing required.",
+      "activities": [
+        "Lava walk (uneven ground)",
+        "Mangrove panga ride"
+      ],
+      "wildlife": [
+        "Flamingos",
+        "Penguins",
+        "Rays",
+        "Sea turtles"
+      ]
+    },
+    {
+      "title": "Puerto Villamil: Sierra Negra volcano or Tintoreras",
+      "weekday": "Friday",
+      "region": "Isabela",
+      "level": "Challenging (optional)",
+      "sites": [
+        "Sierra Negra Volcano",
+        "Las Tintoreras",
+        "Giant Tortoise Breeding Center"
+      ],
+      "morning": "Choose the long hike to the rim of Sierra Negra's vast caldera, or a gentle walk and snorkel at the Tintoreras islets.",
+      "afternoon": "Visit the tortoise breeding center and the wetlands around the small town of Puerto Villamil.",
+      "activities": [
+        "Volcano hike (several hours, optional)",
+        "Snorkeling",
+        "Easy town and wetland walk"
+      ],
+      "wildlife": [
+        "Whitetip reef sharks",
+        "Giant tortoises",
+        "Flamingos",
+        "Blue-footed boobies"
+      ]
+    },
+    {
+      "title": "Santa Cruz: Charles Darwin Research Station and Puerto Ayora",
+      "weekday": "Saturday",
+      "region": "Santa Cruz",
+      "level": "Easy",
+      "sites": [
+        "Charles Darwin Research Station",
+        "Puerto Ayora"
+      ],
+      "morning": "Learn how tortoise populations are being restored at the Charles Darwin Research Station.",
+      "afternoon": "Free time in Puerto Ayora for local coffee, galleries and the fish market, before a farewell dinner on board.",
+      "activities": [
+        "Paved-path walk",
+        "Free time in town"
+      ],
+      "wildlife": [
+        "Giant tortoises",
+        "Pelicans",
+        "Sea lions"
+      ]
+    },
+    {
+      "title": "North Seymour and departure from Baltra",
+      "weekday": "Sunday",
+      "region": "North Seymour",
+      "level": "Easy",
+      "sites": [
+        "North Seymour",
+        "Baltra Airport"
+      ],
+      "morning": "An early walk among nesting frigatebirds and blue-footed boobies, then transfer to Baltra for your flight to mainland Ecuador.",
+      "afternoon": "Fly back to Guayaquil or Quito, or extend your trip with extra nights ashore.",
+      "activities": [
+        "Short rocky walk",
+        "Airport transfer"
+      ],
+      "wildlife": [
+        "Frigatebirds",
+        "Blue-footed boobies",
+        "Swallow-tailed gulls"
+      ]
+    }
+  ],
+  "included": [
+    "Seven nights aboard in your chosen cabin category",
+    "All meals, water, coffee and tea",
+    "Two guided excursions a day with certified naturalist guides",
+    "Snorkeling equipment, kayaks and panga rides",
+    "Transfers between Baltra Airport and the ship on the cruise dates"
+  ],
+  "notIncluded": [
+    "Flights between mainland Ecuador and Galapagos",
+    "Galapagos National Park entrance fee and Transit Control Card",
+    "Travel insurance, gratuities and premium drinks",
+    "Wetsuit rental and optional diving programs"
+  ],
+  "departures": [
+    {
+      "date": "2027-02-07",
+      "season": "Warm season: calmer seas, warmer water",
+      "price": 7290
+    },
+    {
+      "date": "2027-05-16",
+      "season": "Transition months: clear skies, calm water",
+      "price": 6890
+    },
+    {
+      "date": "2027-08-15",
+      "season": "Cool season: peak penguin and whale activity",
+      "price": 7490
+    },
+    {
+      "date": "2027-11-14",
+      "season": "Late cool season: active sea lion pups",
+      "price": 6990
+    }
+  ],
+  "faq": [
+    {
+      "q": "How fit do I need to be for this 8 day Galapagos cruise?",
+      "a": "Most excursions are easy to moderate walks of one to two hours on sand, trails or uneven lava, with wet and dry landings from a small boat. The Sierra Negra volcano hike on day 6 is challenging and optional, with a gentler alternative offered at the same time."
+    },
+    {
+      "q": "What is the best time of year for a western Galapagos cruise?",
+      "a": "The islands can be visited all year. From December to May the water is warmer and the sea is usually calmer. From June to November the water is cooler and rich in nutrients, which brings more marine life to the western islands, with choppier crossings."
+    },
+    {
+      "q": "Are flights to Galapagos included in the price?",
+      "a": "No. Flights from Quito or Guayaquil to Baltra take about two and a half hours and are booked separately. We recommend arriving in mainland Ecuador at least one night before the cruise."
+    },
+    {
+      "q": "What are the Galapagos National Park fees?",
+      "a": "Most international adult visitors currently pay a US$200 National Park entrance fee, with a reduced rate for children, plus a US$20 Transit Control Card. Both are set by the Ecuadorian authorities, can change, and are not included in the cruise price."
+    },
+    {
+      "q": "Will I get seasick?",
+      "a": "Longer crossings usually happen overnight, and conditions are rougher from June to November. Cabins in the middle of the ship on lower decks tend to move less. If you are prone to motion sickness, ask your doctor about medication before you travel."
+    },
+    {
+      "q": "Is this cruise suitable for travelers over 60?",
+      "a": "Yes, for many active travelers. You can choose gentler options on most days, guides help with every boat transfer, and walking sticks are useful on lava. Tell us about any mobility concerns before booking so we can confirm the route suits you."
+    },
+    {
+      "q": "What is included in the cruise fare?",
+      "a": "Your cabin, all meals, water, coffee and tea, two guided excursions a day with naturalist guides, snorkeling equipment, kayaks, panga rides and transfers between Baltra Airport and the ship."
+    },
+    {
+      "q": "Can the itinerary change?",
+      "a": "Yes. Visitor sites and times are assigned and regulated by the Galapagos National Park, and weather or wildlife protection rules can require changes. Any substitute visit follows the same park regulations."
+    }
+  ],
+  "photos": {
+    "hero": {
+      "id": "bartolome-island-pinnacle-rock-galapagos",
+      "widths": [
+        960,
+        1920
+      ],
+      "height": 1231,
+      "alt": "View from Bartolome Island over Pinnacle Rock, a turquoise bay and the volcanic hills of Galapagos",
+      "credit": {
+        "title": "Bartolomé Island Pinnacle Rock",
+        "artist": "Cayambe",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Island_Pinnacle_Rock.jpg"
+      }
+    },
+    "sunset": {
+      "id": "sunset-at-sea-galapagos-cruise",
+      "widths": [
+        960,
+        1920
+      ],
+      "height": 1280,
+      "alt": "Orange and violet sunset over open water seen from a ship east of Santa Fe Island",
+      "credit": {
+        "title": "More sunset shots while underway at sea East of Isla Santa Fe (16689810122)",
+        "artist": "Murray Foubister",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:More_sunset_shots_while_underway_at_sea_East_of_Isla_Santa_Fe_(16689810122).jpg"
+      }
+    },
+    "tortoise": {
+      "id": "giant-tortoise-santa-cruz-highlands",
+      "widths": [
+        600,
+        1000
+      ],
+      "height": 750,
+      "alt": "Giant tortoise grazing in the grassy highlands of Santa Cruz Island",
+      "credit": {
+        "title": "Gigantic Turtle on the Island of Santa Cruz in the Galapagos",
+        "artist": "David Adam Kess",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gigantic_Turtle_on_the_Island_of_Santa_Cruz_in_the_Galapagos.JPG"
+      }
+    },
+    "penguin": {
+      "id": "galapagos-penguin-western-islands",
+      "widths": [
+        600,
+        1000
+      ],
+      "height": 666,
+      "alt": "Galapagos penguin standing on dark lava rock beside the sea",
+      "credit": {
+        "title": "Galapagos penguin 2025-09-02 (54873244259)",
+        "artist": "Enoch Leung",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Galapagos_penguin_2025-09-02_(54873244259).jpg"
+      }
+    },
+    "bay": {
+      "id": "elizabeth-bay-isabela-island",
+      "widths": [
+        600,
+        1000
+      ],
+      "height": 655,
+      "alt": "Blue-footed boobies and a penguin resting on rocks in Elizabeth Bay, Isabela Island",
+      "credit": {
+        "title": "Elizabeth Bay -Isabela Island -birds",
+        "artist": "putneymark",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Bay_-Isabela_Island_-birds.jpg"
+      }
+    },
+    "booby": {
+      "id": "blue-footed-booby-north-seymour",
+      "widths": [
+        600,
+        1000
+      ],
+      "height": 666,
+      "alt": "Blue-footed booby preening on a rock on North Seymour Island",
+      "credit": {
+        "title": "Blue-footed Booby, North Seymour, Galapagos (49731656038)",
+        "artist": "kuhnmi",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue-footed_Booby%2C_North_Seymour%2C_Galapagos_(49731656038).jpg"
+      }
+    }
+  }
+}

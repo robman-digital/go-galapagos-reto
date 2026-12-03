@@ -1,0 +1,6 @@
+{
+  "name": "gogalapagos-george-prototype",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node scripts/build.mjs", "start": "node scripts/serve.mjs" }
+}
