@@ -39,7 +39,7 @@ const productId = pageUrl + '#product';
 const crumbs = [['Home', '/'], ['Itineraries', '/itineraries/'], [trip.name, page.path]];
 const offer = {
   '@type': 'Offer', url: pageUrl, price: trip.priceFrom, priceCurrency: trip.currency,
-  priceValidUntil: trip.priceValidUntil, availability: 'https://schema.org/InStock', seller: { '@id': orgId }
+  validFrom: site.lastUpdated, priceValidUntil: trip.priceValidUntil, availability: 'https://schema.org/InStock', seller: { '@id': orgId }
 };
 const graph = [
   { '@type': 'Organization', '@id': orgId, name: site.brand, url: site.brandUrl },
