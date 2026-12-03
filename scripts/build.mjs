@@ -88,12 +88,12 @@ ${schema}</head>
 <aside class="notice" aria-label="Prototype notice"><div class="wrap"><p>Prototype for a technical assessment. The M/V Galapagos George, its dates and prices are fictional.</p></div></aside>
 <header class="site-header"><div class="bar">
 <a class="logo" href="/">${esc(site.ship)}</a>
-<nav aria-label="Main"><ul><li><a href="/the-ship/">The ship</a></li><li><a href="/itineraries/">Itineraries</a></li><li><a href="/departures-and-rates/">Rates</a></li><li><a class="nav-cta" href="/request-a-quote/" data-cta="header">Request a quote</a></li></ul></nav>
+<nav aria-label="Main"><ul><li><a href="${page.path}">8 day cruise</a></li><li><a href="${page.path}#itinerary">Itinerary</a></li><li><a href="${page.path}#faq">FAQ</a></li><li><a class="nav-cta" href="/request-a-quote/" data-cta="header">Request a quote</a></li></ul></nav>
 </div></header>
 ${body}
 <footer><div class="wrap">
 <p>${esc(site.ship)} · Operated by ${esc(site.brand)} (fictional ship, prototype).</p>
-<nav aria-label="Footer"><a href="/the-ship/cabins/">Cabins</a> · <a href="/blog/best-time-to-visit-galapagos/">Best time to visit Galapagos</a> · <a href="/blog/galapagos-cruise-for-seniors/">Galapagos cruise for seniors</a> · <a href="${site.brandUrl}">${esc(site.brand)}</a></nav>
+<nav aria-label="Footer"><a href="/the-ship/">The ship</a> · <a href="/the-ship/cabins/">Cabins</a> · <a href="/itineraries/">Itineraries</a> · <a href="/departures-and-rates/">Rates</a> · <a href="/blog/best-time-to-visit-galapagos/">Best time to visit Galapagos</a> · <a href="/blog/galapagos-cruise-for-seniors/">Galapagos cruise for seniors</a> · <a href="${site.brandUrl}">${esc(site.brand)}</a></nav>
 ${credits}
 </div></footer>
 <script src="/assets/js/main.js" defer></script>
