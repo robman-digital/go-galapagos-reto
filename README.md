@@ -2,7 +2,8 @@
 
 Caso práctico para el puesto de Desarrollador Web y SEO. El barco, las fechas y los precios son ficticios. La página está en inglés porque el mercado objetivo es EE. UU.
 
-- **Página:** `/itineraries/8-day-galapagos-cruise-western-islands/`
+- **Prototipo publicado:** https://go-galapagos-reto.vercel.app/itineraries/8-day-galapagos-cruise-western-islands/
+- **Home:** https://go-galapagos-reto.vercel.app/ (keyword `luxury galapagos cruise`)
 - **Palabra clave objetivo:** `8 day galapagos cruise` (Semrush US, 3 de diciembre de 2026: 70 búsquedas al mes, KD 7)
 - **Figma (flujo de usuario y pantallas):** https://www.figma.com/design/x5FK4wf8AR6sauCUw8KsgF/
 
@@ -23,7 +24,7 @@ No tiene dependencias. `SITE_URL` permite cambiar el dominio canónico; en Verce
 - **JSON-LD `@graph`:** Organization, WebPage, BreadcrumbList, Product + Offer, TouristTrip (ItemList de los días) y FAQPage. La página y el marcado salen del mismo archivo JSON, así que no pueden contradecirse.
 - **Sin `aggregateRating` ni `review`:** no existen reseñas reales, e inventarlas incumple las directrices de Google.
 - **Base técnica:** canónico autorreferenciado, Open Graph, sitemap, robots.txt, CSS en línea, sin peticiones a terceros y fotos WebP responsivas de Wikimedia Commons (con crédito en el pie) y texto alternativo descriptivo.
-- **Resto de la arquitectura:** las demás páginas son provisionales y llevan `noindex, follow`, para que los enlaces internos funcionen sin indexar contenido pobre.
+- **Resto de la arquitectura:** la home y el itinerario son indexables y están en el sitemap; las demás páginas son provisionales y llevan `noindex, follow`, para que los enlaces internos funcionen sin indexar contenido pobre.
 - **Medición:** eventos en `dataLayer`: `select_cta`, `filter_itinerary` y `generate_lead` (el formulario es de demostración y no envía nada).
 
 ## Validación (después de publicar)

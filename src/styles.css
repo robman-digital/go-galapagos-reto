@@ -65,6 +65,7 @@ section p{max-width:40rem;color:var(--muted)}
 .panel{background:var(--navy);color:#fff;border-radius:4px;display:flex;align-items:center;padding:clamp(1.75rem,4vw,3.5rem)}
 .panel ul{margin:0;padding:0;list-style:none;width:100%;font-family:var(--serif);font-size:clamp(1.1rem,1.7vw,1.4rem);line-height:1.45}
 .panel li{padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.18)}.panel li:last-child{border:0}
+.feature{overflow:hidden;border-radius:4px}.feature img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .pinned{display:grid;gap:2.5rem;align-items:start}
 .aside figure{overflow:hidden;border-radius:4px;margin-top:2rem}
 .aside img{width:100%;aspect-ratio:4/3;object-fit:cover}
@@ -90,7 +91,7 @@ details[open]>summary::after{transform:rotate(225deg)}
 .body dl{margin:0}.body dt{font-weight:600;font-size:.85rem;margin-top:1rem;color:var(--bronze-dark)}.body dt:first-child{margin-top:0}.body dd{margin:.1rem 0 0}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:.35rem 0 0}
 .chips li{background:var(--sand-2);border-radius:3px;padding:.15rem .65rem;font-size:.85rem}
-#included h2,#dates h2,#faq h2,#related h2{text-align:center}
+#included h2,#dates h2,#faq h2,#related h2,#planning h2{text-align:center}
 .cols{display:grid;gap:3rem;margin-top:3rem}@media(min-width:48rem){.cols{grid-template-columns:1fr 1fr;gap:5rem}}
 .cols h3{font-family:var(--serif);font-weight:400;font-size:1.4rem;color:var(--navy);padding-bottom:.75rem;border-bottom:1px solid var(--bronze)}
 .cols ul{list-style:none;padding:0;margin:0}.cols li{padding:.85rem 0;border-bottom:1px solid var(--line);font-size:.96rem}

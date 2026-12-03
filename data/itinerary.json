@@ -3,7 +3,7 @@
     "brand": "Go Galapagos",
     "brandUrl": "https://gogalapagos.com/",
     "ship": "M/V Galapagos George",
-    "defaultUrl": "https://gogalapagos-george.vercel.app",
+    "defaultUrl": "https://go-galapagos-reto.vercel.app",
     "lastUpdated": "2026-12-03"
   },
   "page": {
@@ -13,6 +13,12 @@
     "h1": "8 Day Galapagos Cruise: Western Islands Expedition",
     "lead": "Seven nights aboard the M/V Galapagos George, a 100-guest expedition ship, following the young volcanic west: Santiago, Fernandina, Isabela and Santa Cruz.",
     "heroAlt": "View from Bartolome Island over Pinnacle Rock, a turquoise bay and the volcanic hills of Galapagos"
+  },
+  "home": {
+    "title": "Luxury Galapagos Cruise Aboard the M/V Galapagos George",
+    "description": "Luxury Galapagos cruise aboard the M/V George: a 100-guest expedition ship, naturalist guides and an 8 day western islands route. Request a quote.",
+    "h1": "Luxury Galapagos Cruise Aboard the M/V George",
+    "lead": "A 100-guest expedition ship for travelers who want wild islands by day and a comfortable cabin by night."
   },
   "trip": {
     "name": "8-Day Western Islands Galapagos Cruise",
