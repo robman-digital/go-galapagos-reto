@@ -1,45 +1,45 @@
-# M/V Galapagos George: 8-day itinerary prototype
+# M/V Galapagos George: prototipo de itinerario de 8 días
 
-Technical assessment for a Web & SEO Developer role. The ship, dates and prices are fictional.
+Caso práctico para el puesto de Desarrollador Web y SEO. El barco, las fechas y los precios son ficticios. La página está en inglés porque el mercado objetivo es EE. UU.
 
-- **Page:** `/itineraries/8-day-galapagos-cruise-western-islands/`
-- **Target keyword:** `8 day galapagos cruise` (Semrush US, 3 Dec 2026: 70 searches/month, KD 7)
-- **Figma (user flow and screens):** https://www.figma.com/design/x5FK4wf8AR6sauCUw8KsgF/
+- **Página:** `/itineraries/8-day-galapagos-cruise-western-islands/`
+- **Palabra clave objetivo:** `8 day galapagos cruise` (Semrush US, 3 de diciembre de 2026: 70 búsquedas al mes, KD 7)
+- **Figma (flujo de usuario y pantallas):** https://www.figma.com/design/x5FK4wf8AR6sauCUw8KsgF/
 
-## Run
+## Cómo ejecutarlo
 
 ```
 npm run build   # data/itinerary.json -> public/
 npm start       # http://localhost:4173
 ```
 
-No dependencies. `SITE_URL` overrides the canonical domain; on Vercel it uses `VERCEL_PROJECT_PRODUCTION_URL`.
+No tiene dependencias. `SITE_URL` permite cambiar el dominio canónico; en Vercel se usa `VERCEL_PROJECT_PRODUCTION_URL`.
 
-## SEO decisions
+## Decisiones SEO
 
-- Keyword at the start of the title (52 characters) and in the H1 and URL; 151-character meta description with a call to action.
-- One H1, H2 per section, H3 per day and per question.
-- All 8 days and all answers are in the HTML. JavaScript only adds filters and "expand all".
-- JSON-LD `@graph`: Organization, WebPage, BreadcrumbList, Product + Offer, TouristTrip (ItemList of days), FAQPage. Page and schema are generated from the same JSON file, so they cannot drift apart.
-- No `aggregateRating` or `review`: there are no real reviews, and inventing them breaks Google's guidelines.
-- Self-referencing canonical, Open Graph, sitemap, robots.txt, inlined CSS, no third-party requests, responsive WebP photos from Wikimedia Commons (credited in the footer) with descriptive alt text.
-- The other pages in the architecture are placeholders marked `noindex, follow`, so internal links resolve without indexing thin content.
-- `dataLayer` events: `select_cta`, `filter_itinerary`, `generate_lead` (demo form, nothing is sent).
+- **Palabra clave** al inicio del title (52 caracteres) y presente en el H1 y la URL; meta description de 151 caracteres con llamada a la acción.
+- **Jerarquía:** un solo H1, un H2 por sección y un H3 por cada día y cada pregunta.
+- **Contenido en el HTML:** los 8 días y todas las respuestas están en el HTML. JavaScript solo añade los filtros y el botón para expandir todo.
+- **JSON-LD `@graph`:** Organization, WebPage, BreadcrumbList, Product + Offer, TouristTrip (ItemList de los días) y FAQPage. La página y el marcado salen del mismo archivo JSON, así que no pueden contradecirse.
+- **Sin `aggregateRating` ni `review`:** no existen reseñas reales, e inventarlas incumple las directrices de Google.
+- **Base técnica:** canónico autorreferenciado, Open Graph, sitemap, robots.txt, CSS en línea, sin peticiones a terceros y fotos WebP responsivas de Wikimedia Commons (con crédito en el pie) y texto alternativo descriptivo.
+- **Resto de la arquitectura:** las demás páginas son provisionales y llevan `noindex, follow`, para que los enlaces internos funcionen sin indexar contenido pobre.
+- **Medición:** eventos en `dataLayer`: `select_cta`, `filter_itinerary` y `generate_lead` (el formulario es de demostración y no envía nada).
 
-## Validation (after publishing)
+## Validación (después de publicar)
 
-1. [Rich Results Test](https://search.google.com/test/rich-results): reports Product snippet, Breadcrumb and FAQ. Google has limited FAQ rich results since 2023; the markup is still valid.
-2. [Schema Markup Validator](https://validator.schema.org/): validates `TouristTrip`, which has no Google rich result.
-3. [PageSpeed Insights](https://pagespeed.web.dev/): SEO and accessibility scores.
+1. [Rich Results Test](https://search.google.com/test/rich-results): informa de Product snippet, Breadcrumb y FAQ. Google limita los resultados enriquecidos de FAQ desde 2023; el marcado sigue siendo válido.
+2. [Schema Markup Validator](https://validator.schema.org/): valida `TouristTrip`, que no genera resultado enriquecido en Google.
+3. [PageSpeed Insights](https://pagespeed.web.dev/): puntuaciones de SEO y accesibilidad.
 
-Screenshots go in `docs/validation/`.
+Las capturas se guardarán en `docs/validation/`.
 
-## How it maps to HubSpot CMS
+## Cómo se traduce a HubSpot CMS
 
-| Prototype | HubSpot |
+| Prototipo | HubSpot |
 |---|---|
-| `data/itinerary.json` | HubDB tables (itineraries, days, departures) with dynamic pages |
-| `scripts/build.mjs` | HubL template in a custom theme (`hs` CLI) |
-| Day accordion and FAQ | Custom modules with repeater fields; the FAQ module prints HTML and JSON-LD |
-| Title, meta, URL, canonical, sitemap, redirects | Native page settings |
-| Demo quote form | HubSpot form connected to the CRM, with workflows |
+| `data/itinerary.json` | Tablas de HubDB (itinerarios, días y salidas) con páginas dinámicas |
+| `scripts/build.mjs` | Plantilla HubL en un tema propio (CLI `hs`) |
+| Acordeón de días y FAQ | Módulos personalizados con campos repetibles; el módulo de FAQ imprime el HTML y el JSON-LD |
+| Title, meta, URL, canónico, sitemap y redirecciones | Ajustes nativos de página |
+| Formulario de cotización de demostración | Formulario de HubSpot conectado al CRM, con workflows |
