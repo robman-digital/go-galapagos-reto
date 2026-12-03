@@ -27,13 +27,20 @@ No tiene dependencias. `SITE_URL` permite cambiar el dominio canónico; en Verce
 - **Resto de la arquitectura:** la home y el itinerario son indexables y están en el sitemap; las demás páginas son provisionales y llevan `noindex, follow`, para que los enlaces internos funcionen sin indexar contenido pobre.
 - **Medición:** eventos en `dataLayer`: `select_cta`, `filter_itinerary` y `generate_lead` (el formulario es de demostración y no envía nada).
 
-## Validación (después de publicar)
+## Validación (3 de diciembre de 2026, URL publicada)
 
-1. [Rich Results Test](https://search.google.com/test/rich-results): informa de Product snippet, Breadcrumb y FAQ. Google limita los resultados enriquecidos de FAQ desde 2023; el marcado sigue siendo válido.
-2. [Schema Markup Validator](https://validator.schema.org/): valida `TouristTrip`, que no genera resultado enriquecido en Google.
-3. [PageSpeed Insights](https://pagespeed.web.dev/): puntuaciones de SEO y accesibilidad.
+| Herramienta | Resultado | Captura |
+|---|---|---|
+| [Rich Results Test](https://search.google.com/test/rich-results) | 3 elementos válidos: fragmento de producto, ficha de comerciante y ruta de exploración. Sin errores | [resumen](docs/validation/rich-results-test-resumen.jpg), [tipos](docs/validation/rich-results-test-tipos.jpg) |
+| [Schema Markup Validator](https://validator.schema.org/) | WebPage, TouristTrip y FAQPage: 0 errores y 0 advertencias | [captura](docs/validation/schema-markup-validator.jpg) |
+| [PageSpeed Insights](https://pagespeed.web.dev/) (móvil, laboratorio) | Rendimiento 100, Accesibilidad 100, Prácticas recomendadas 100, SEO 100. LCP 1,2 s, TBT 0 ms, CLS 0 | [captura](docs/validation/pagespeed-movil.jpg) |
 
-Las capturas se guardarán en `docs/validation/`.
+**Avisos opcionales de la Rich Results Test** ([captura](docs/validation/rich-results-test-avisos-producto.jpg)):
+
+- `aggregateRating` y `review`: se omiten a propósito, porque no hay reseñas reales.
+- `shippingDetails` y `hasMerchantReturnPolicy`: pensados para productos físicos; no aplican a un crucero.
+
+**FAQPage:** Google [dejó de mostrar los resultados enriquecidos de FAQ en mayo de 2026](https://searchengineland.com/google-to-no-longer-support-faq-rich-results-476957) y la Rich Results Test ya no los informa. El marcado sigue siendo válido y se comprueba en el Schema Markup Validator, igual que `TouristTrip`.
 
 ## Cómo se traduce a HubSpot CMS
 
