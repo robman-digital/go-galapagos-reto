@@ -93,7 +93,7 @@ ${schema}</head>
 ${body}
 <footer><div class="wrap">
 <p>${esc(site.ship)} · Operated by ${esc(site.brand)} (fictional ship, prototype).</p>
-<nav aria-label="Footer"><a href="/the-ship/">The ship</a> · <a href="/the-ship/cabins/">Cabins</a> · <a href="/itineraries/">Itineraries</a> · <a href="/departures-and-rates/">Rates</a> · <a href="/blog/best-time-to-visit-galapagos/">Best time to visit Galapagos</a> · <a href="/blog/galapagos-cruise-for-seniors/">Galapagos cruise for seniors</a> · <a href="${site.brandUrl}">${esc(site.brand)}</a></nav>
+<nav aria-label="Footer"><a href="/the-ship/">The ship</a> · <a href="/the-ship/cabins/">Cabins</a> · <a href="/itineraries/">Itineraries</a> · <a href="/departures-and-rates/">Rates</a> · <a href="/blog/best-time-to-visit-galapagos/">Best time to visit Galapagos</a> · <a href="/blog/galapagos-cruise-for-seniors/">Galapagos cruise for seniors</a> · <a href="/blog/how-to-choose-a-galapagos-cruise/">How to choose a Galapagos cruise</a> · <a href="${site.brandUrl}">${esc(site.brand)}</a></nav>
 ${credits}
 </div></footer>
 <script src="/assets/js/main.js" defer></script>
@@ -287,8 +287,9 @@ const stubs = [
   ['/the-ship/cabins/', 'Cabins | M/V Galapagos George', 'Cabins and Suites', 'Planned cabins page with sizes, decks and occupancy.'],
   ['/itineraries/', 'Galapagos Cruise Itineraries | M/V George', 'Best Galapagos Cruise Itinerary Options', 'Planned itineraries hub, targeting "best galapagos cruise itinerary".'],
   ['/departures-and-rates/', 'Departures and Rates | M/V Galapagos George', 'Galapagos Cruise Cost, Departures and Rates', 'Planned rates page, targeting "galapagos cruise cost".'],
-  ['/blog/best-time-to-visit-galapagos/', 'Best Time to Visit Galapagos | Guide', 'Best Time to Visit Galapagos', 'Planned blog article.'],
-  ['/blog/galapagos-cruise-for-seniors/', 'Best Galapagos Cruise for Seniors | Guide', 'Best Galapagos Cruise for Seniors', 'Planned blog article.'],
+  ['/blog/best-time-to-visit-galapagos/', 'Best Time to Visit Galapagos: A Month-by-Month Guide', 'Best Time to Visit Galapagos: A Month-by-Month Guide', 'Planned blog article.'],
+  ['/blog/galapagos-cruise-for-seniors/', 'Best Galapagos Cruise for Seniors: Comfort and Pace', 'Best Galapagos Cruise for Seniors: Comfort and Pace', 'Planned blog article.'],
+  ['/blog/how-to-choose-a-galapagos-cruise/', 'Best Galapagos Cruises: How to Choose the Right One', 'Best Galapagos Cruises: How to Choose the Right One', 'Planned blog article.'],
   ['/request-a-quote/', 'Request a Quote | M/V Galapagos George', 'Request a Quote', 'Demo form. In HubSpot this would be a native form connected to the CRM.']
 ];
 const quoteForm = `<form data-quote-form>
